@@ -351,8 +351,6 @@ in
 
         # no per-command stubs: an extern/def makes nu complete its own (empty)
         # declared flags for a leading `-`; the external completer handles all.
-        mkdir -p $out/share/nushell/vendor/autoload
-        install -m 0644 ${snippetFile} $out/share/nushell/vendor/autoload/inshellah.nu
       '';
   };
 }
